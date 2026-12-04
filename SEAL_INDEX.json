@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e244-integer-policy-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e244-integer-policy-2026-11-25/",
+   "decision_id": "fd_0c72ea50e8d644819be36119",
+   "ip_flagged": 0,
+   "merkle_root": "8622c156bc5ab511e4ed7eff5c3ecfbbe1289633a7a94d591147fe6469e69ee2",
+   "seal_label": "OMEGA-000000185",
+   "seal_number": 185,
+   "sealed_at": "2026-11-25T02:27:05Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e244_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e244.verify.v1\", \"checks\": 39, \"passed\": 39, \"failed\": [], \"witnesses_reapplied\": 82, \"verdict\": \"NOT_SUPPORTED\", \"spend_usd\": 0.009541}"
+  }
+ }
+}

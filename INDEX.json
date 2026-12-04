@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e244-integer-policy-2026-11-25",
+  "seal": "OMEGA-000000185",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T02:27:05Z",
+  "sealed_merkle_root": "8622c156bc5ab511e4ed7eff5c3ecfbbe1289633a7a94d591147fe6469e69ee2",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ }
+]
